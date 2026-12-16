@@ -1,0 +1,3554 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-25T03:23:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 648675394,
+      "lat": 22.36765,
+      "lon": 113.99175,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "3",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3527.86",
+        "seamark:type": "light_minor",
+        "source": "eSeaGo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079542,
+      "lat": 22.2020416,
+      "lon": 113.9873429,
+      "tags": {
+        "man_made": "lighthouse",
+        "seamark:light:1:character": "Fl",
+        "seamark:light:1:colour": "white",
+        "seamark:light:1:group": "3",
+        "seamark:light:1:height": "14",
+        "seamark:light:1:period": "10",
+        "seamark:light:1:range": "7",
+        "seamark:light:1:sector_end": "274",
+        "seamark:light:1:sector_start": "48.5",
+        "seamark:light:1:sequence": "0.5+(1.5),0.5+(1.5),0.5+(5.5)",
+        "seamark:light:reference": "F 3523.4",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079551,
+      "lat": 22.1877,
+      "lon": 113.9066333,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "2",
+        "seamark:light:height": "27",
+        "seamark:light:period": "6",
+        "seamark:light:range": "7",
+        "seamark:light:reference": "P 3523.8",
+        "seamark:light:sequence": "0.3+(2)+0.3+(3.4)",
+        "seamark:name": "Pak Kok",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2025-08-27."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079598,
+      "lat": 22.1566333,
+      "lon": 113.9032,
+      "tags": {
+        "man_made": "lighthouse",
+        "name:en": "Tai A Chau",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "4",
+        "seamark:light:height": "30",
+        "seamark:light:period": "15",
+        "seamark:light:range": "9",
+        "seamark:light:reference": "P 3523.6",
+        "seamark:light:sequence": "0.4+(10.4)+0.4+(1)+0.4+(1)+0.4+(1)",
+        "seamark:name": "Nam Kok Tsui",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2025-08-20."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079617,
+      "lat": 22.1794444,
+      "lon": 113.7955556,
+      "tags": {
+        "man_made": "lighthouse",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "68",
+        "seamark:light:period": "8",
+        "seamark:light:range": "18",
+        "seamark:light:reference": "P 3521.35",
+        "seamark:light:sequence": "0.5+(7.5)",
+        "seamark:name": "Rongshutou Dao",
+        "seamark:type": "light_major",
+        "source": "China MSA Notice No. 1383/2018"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079858,
+      "lat": 22.2335667,
+      "lon": 113.8301667,
+      "tags": {
+        "alt_name:en": "Yin Pai",
+        "loc_name:en": "Pak Fa Pai",
+        "name:en": "Wong Fa Pai",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "3",
+        "seamark:light:height": "7",
+        "seamark:light:period": "15",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3524.5",
+        "seamark:name": "Wong Fa Pai",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2025-08-27."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079860,
+      "lat": 22.34115,
+      "lon": 113.8904333,
+      "tags": {
+        "man_made": "lighthouse",
+        "name:en": "Sha Chau Lighthouse",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "4",
+        "seamark:light:height": "28",
+        "seamark:light:period": "10",
+        "seamark:light:range": "10",
+        "seamark:light:reference": "P 3525.5",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2026-02-21.",
+        "wikidata": "Q30016792",
+        "wikimedia_commons": "Category:Sha Chau Lighthouse"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079866,
+      "lat": 22.3508167,
+      "lon": 113.8899,
+      "tags": {
+        "seamark:light:1:character": "Oc",
+        "seamark:light:1:colour": "white",
+        "seamark:light:1:height": "7",
+        "seamark:light:1:period": "10",
+        "seamark:light:1:range": "3",
+        "seamark:light:1:sector_end": "264",
+        "seamark:light:1:sector_start": "262",
+        "seamark:light:reference": "P 3525.6",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2025-08-20."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079874,
+      "lat": 22.3708833,
+      "lon": 113.9740333,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "7",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3527.66",
+        "seamark:name": "Tuen Mun",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2025-08-20."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079878,
+      "lat": 22.3721833,
+      "lon": 113.9735,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "7",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3527.7",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2025-08-20."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079887,
+      "lat": 22.3730667,
+      "lon": 113.9773,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "7",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3527.72",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2025-08-20."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079889,
+      "lat": 22.3740667,
+      "lon": 113.9774167,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "7",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3527.73",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2025-08-20."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079893,
+      "lat": 22.3670833,
+      "lon": 113.9892167,
+      "tags": {
+        "seamark:information": "Aero Q.R. mark summits close N and NNE.",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "3",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3527.8",
+        "seamark:name": "Gold Coast Marina",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079901,
+      "lat": 22.3672033,
+      "lon": 113.9877795,
+      "tags": {
+        "seamark:information": "Fl.R. and Fl.G. mark interior approach to marina.",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "3",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "F 3527.82",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079905,
+      "lat": 22.3705167,
+      "lon": 113.9614167,
+      "tags": {
+        "man_made": "beacon",
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "5",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3527.6",
+        "seamark:name": "Tsing Shan Wan",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2025-08-20."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079908,
+      "lat": 22.3642,
+      "lon": 113.9859,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "3",
+        "seamark:light:range": "1",
+        "seamark:light:reference": "P 3527.74",
+        "seamark:name": "Tuen Mun Castle Peak Bay",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079937,
+      "lat": 22.3805333,
+      "lon": 113.8780167,
+      "tags": {
+        "man_made": "lighthouse",
+        "name:en": "Lung Kwu Chau Lighthouse",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "53",
+        "seamark:light:period": "5",
+        "seamark:light:range": "15",
+        "seamark:light:reference": "P 3526",
+        "seamark:light:sequence": "0.4+(4.6)",
+        "seamark:name": "Lung Kwu Chau",
+        "seamark:type": "light_major",
+        "source": "US NGA Pub. 112. 2025-08-20.",
+        "wikidata": "Q105174548"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079947,
+      "lat": 22.4216,
+      "lon": 113.9136,
+      "tags": {
+        "seamark:beacon_lateral:category": "starboard",
+        "seamark:beacon_lateral:colour": "green",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:information": "Channel marked by lighted beacons",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "9",
+        "seamark:light:period": "3",
+        "seamark:light:range": "2",
+        "seamark:light:reference": "P 3526.6",
+        "seamark:name": "Nim Wan, No.1",
+        "seamark:radar_reflector": "yes",
+        "seamark:type": "beacon_lateral",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079948,
+      "lat": 22.4291667,
+      "lon": 113.9219,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "3",
+        "seamark:light:range": "2",
+        "seamark:light:reference": "P 3526.8",
+        "seamark:name": "NE",
+        "seamark:type": "light_minor",
+        "source": "https://www.hydro.gov.hk/ntm/notice/2017-11.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079957,
+      "lat": 22.41065,
+      "lon": 113.9028667,
+      "tags": {
+        "seamark:beacon_cardinal:category": "west",
+        "seamark:beacon_cardinal:colour": "yellow;black;yellow",
+        "seamark:beacon_cardinal:colour_pattern": "horizontal",
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "9",
+        "seamark:light:height": "4",
+        "seamark:light:period": "15",
+        "seamark:light:range": "2",
+        "seamark:light:reference": "P 3526.25",
+        "seamark:name": "Black Point Power Station.",
+        "seamark:topmark:colour": "black",
+        "seamark:topmark:shape": "2 cones point together",
+        "seamark:type": "beacon_cardinal",
+        "source": "US NGA Pub. 112. 2026-02-21."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079965,
+      "lat": 22.4789489,
+      "lon": 113.8805376,
+      "tags": {
+        "seamark:light:category": "lower",
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "39",
+        "seamark:light:period": "4",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3458",
+        "seamark:name": "Chi-Wan",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079971,
+      "lat": 22.4826903,
+      "lon": 113.8804571,
+      "tags": {
+        "seamark:light:category": "upper",
+        "seamark:light:character": "Oc",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "48",
+        "seamark:light:period": "5",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3458.1",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079984,
+      "lat": 22.4757731,
+      "lon": 113.9107486,
+      "tags": {
+        "seamark:light:category": "lower",
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "14",
+        "seamark:light:period": "2",
+        "seamark:light:range": "2",
+        "seamark:light:reference": "P 3457.4",
+        "seamark:name": "Shekou",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079989,
+      "lat": 22.4794054,
+      "lon": 113.9136446,
+      "tags": {
+        "seamark:information": "daymark, point down; 58.",
+        "seamark:light:category": "rear",
+        "seamark:light:character": "Oc",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "18",
+        "seamark:light:period": "5",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3457.41",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293079997,
+      "lat": 22.5100833,
+      "lon": 113.99505,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "2",
+        "seamark:light:height": "6",
+        "seamark:light:period": "6",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3527.1",
+        "seamark:name": "Nam Sha Po",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293080000,
+      "lat": 22.4760667,
+      "lon": 113.9622667,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "2",
+        "seamark:light:range": "2",
+        "seamark:light:reference": "P 3527",
+        "seamark:name": "Hau Hoi Wan",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293080001,
+      "lat": 22.4723153,
+      "lon": 113.9478436,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "6",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3526.9",
+        "seamark:light:sequence": "0.3+(2.7)",
+        "seamark:name": "Lau Fau",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293080019,
+      "lat": 22.5473611,
+      "lon": 113.8188611,
+      "tags": {
+        "man_made": "lighthouse",
+        "seamark:light:1:character": "Fl",
+        "seamark:light:1:colour": "white",
+        "seamark:light:1:group": "2",
+        "seamark:light:1:height": "8",
+        "seamark:light:1:period": "6",
+        "seamark:light:1:range": "10",
+        "seamark:light:1:sector_end": "245",
+        "seamark:light:1:sector_start": "272",
+        "seamark:light:reference": "P 3459",
+        "seamark:name": "Xiya Island",
+        "seamark:type": "light_major",
+        "source": "China MSA Notice No. 1236/2016"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1293080030,
+      "lat": 22.4168056,
+      "lon": 113.7823889,
+      "tags": {
+        "name:en": "Neilingding Dao",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "2",
+        "seamark:light:height": "14",
+        "seamark:light:period": "5",
+        "seamark:light:range": "12",
+        "seamark:light:reference": "P 3526.5",
+        "seamark:light:sequence": "0.5+(1)+0.5+(3)",
+        "seamark:name": "Neilingding Dao",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2025-08-20."
+      }
+    },
+    {
+      "type": "node",
+      "id": 2179747074,
+      "lat": 22.3674667,
+      "lon": 113.9904333,
+      "tags": {
+        "seamark:information": "Aero Q.R. mark summits close N and NNE.",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "3",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3527.84",
+        "seamark:name": "Gold Coast Marina",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 2179762599,
+      "lat": 22.3593167,
+      "lon": 113.9374,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "6",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3527.4",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2179861758,
+      "lat": 22.4225333,
+      "lon": 113.9128,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:information": "Channel marked by lighted beacons",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "6",
+        "seamark:light:period": "3",
+        "seamark:light:range": "2",
+        "seamark:light:reference": "P 3526.61",
+        "seamark:name": "Nim Wan, No.2",
+        "seamark:radar_reflector": "yes",
+        "seamark:type": "beacon_lateral",
+        "source": "https://www.hydro.gov.hk/ntm/notice/2019-25.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2179861765,
+      "lat": 22.4234833,
+      "lon": 113.9180833,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:information": "Channel marked by lighted beacons",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "6",
+        "seamark:light:period": "3",
+        "seamark:light:range": "2",
+        "seamark:light:reference": "P 3526.62",
+        "seamark:name": "Nim Wan, No.4",
+        "seamark:radar_reflector": "yes",
+        "seamark:type": "beacon_lateral",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 2179861771,
+      "lat": 22.4247333,
+      "lon": 113.9228,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:information": "Channel marked by lighted beacons",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "6",
+        "seamark:light:period": "3",
+        "seamark:light:range": "2",
+        "seamark:light:reference": "P 3526.63",
+        "seamark:name": "Nim Wan, No.6",
+        "seamark:radar_reflector": "yes",
+        "seamark:type": "beacon_lateral",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 2179861778,
+      "lat": 22.4246167,
+      "lon": 113.92615,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:information": "Channel marked by lighted beacons",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "6",
+        "seamark:light:period": "3",
+        "seamark:light:range": "2",
+        "seamark:light:reference": "P 3526.64",
+        "seamark:name": "Nim Wan, No.8",
+        "seamark:radar_reflector": "yes",
+        "seamark:type": "beacon_lateral",
+        "source": "https://www.hydro.gov.hk/ntm/notice/2019-25.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2180967831,
+      "lat": 22.2471167,
+      "lon": 113.857,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:period": "3",
+        "seamark:light:reference": "P 3524.81",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2180967834,
+      "lat": 22.2476333,
+      "lon": 113.8580833,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:period": "3",
+        "seamark:light:reference": "P 3524.82",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2180967837,
+      "lat": 22.2512333,
+      "lon": 113.85365,
+      "tags": {
+        "seamark:beacon_cardinal:category": "west",
+        "seamark:beacon_cardinal:colour": "yellow;black;yellow",
+        "seamark:beacon_cardinal:colour_pattern": "horizontal",
+        "seamark:beacon_cardinal:shape": "pile",
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "9",
+        "seamark:light:height": "5",
+        "seamark:light:period": "15",
+        "seamark:light:range": "4",
+        "seamark:light:reference": "P 3524.8",
+        "seamark:topmark:colour": "black",
+        "seamark:topmark:shape": "2 cones point together",
+        "seamark:type": "beacon_cardinal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2180967852,
+      "lat": 22.2521,
+      "lon": 113.8575167,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:period": "3",
+        "seamark:light:reference": "P 3524.83",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2180967856,
+      "lat": 22.2532167,
+      "lon": 113.8577,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:period": "3",
+        "seamark:light:reference": "P 3524.84",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2180967968,
+      "lat": 22.4746833,
+      "lon": 113.9570667,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "green",
+        "seamark:light:reference": "P 3526.941",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2180967970,
+      "lat": 22.4748,
+      "lon": 113.9572,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "green",
+        "seamark:light:reference": "P 3526.94",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2180967971,
+      "lat": 22.4751833,
+      "lon": 113.9565667,
+      "tags": {
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "white",
+        "seamark:light:period": "4",
+        "seamark:light:reference": "P 3526.931",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2180967972,
+      "lat": 22.4752833,
+      "lon": 113.9567,
+      "tags": {
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "white",
+        "seamark:light:period": "4",
+        "seamark:light:reference": "P 3526.93",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2180967973,
+      "lat": 22.4756667,
+      "lon": 113.9560667,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:reference": "P 3526.921",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2180967974,
+      "lat": 22.4757667,
+      "lon": 113.9561833,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:reference": "P 3526.92",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2181969795,
+      "lat": 22.2843611,
+      "lon": 113.7238889,
+      "tags": {
+        "man_made": "beacon",
+        "seamark:beacon_isolated_danger:colour": "black;red;black",
+        "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:period": "2",
+        "seamark:name": "No.3",
+        "seamark:topmark:colour": "black",
+        "seamark:topmark:shape": "2 spheres",
+        "seamark:type": "beacon_isolated_danger",
+        "source": "China MSA Notice No. 219/2012"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2182095278,
+      "lat": 22.2216667,
+      "lon": 113.5986389,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "yellow",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge Pier No.1",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2182095279,
+      "lat": 22.2218889,
+      "lon": 113.5984722,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "yellow",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge Pier No.2",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703230,
+      "lat": 22.2922,
+      "lon": 113.8973833,
+      "tags": {
+        "seamark:beacon_cardinal:category": "north",
+        "seamark:beacon_cardinal:colour": "black;yellow",
+        "seamark:beacon_cardinal:colour_pattern": "horizontal",
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "5",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3525.15",
+        "seamark:topmark:colour": "black",
+        "seamark:topmark:shape": "2 cones up",
+        "seamark:type": "beacon_cardinal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703260,
+      "lat": 22.2940333,
+      "lon": 113.9388833,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "green",
+        "seamark:light:reference": "P 3527.88",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703283,
+      "lat": 22.2943667,
+      "lon": 113.93925,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:reference": "P 3527.885",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703322,
+      "lat": 22.3032667,
+      "lon": 113.8966333,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "8",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3525.24",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703338,
+      "lat": 22.3061333,
+      "lon": 113.8953333,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "8",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3525.25",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703400,
+      "lat": 22.31945,
+      "lon": 113.9458,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "6",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3525.3",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703433,
+      "lat": 22.35945,
+      "lon": 113.9428667,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "7",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3527.51",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703438,
+      "lat": 22.3613,
+      "lon": 113.9381167,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "7",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3527.5",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703442,
+      "lat": 22.3663167,
+      "lon": 113.9896333,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "3",
+        "seamark:light:period": "3",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3527.82",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703466,
+      "lat": 22.3737317,
+      "lon": 113.9215831,
+      "tags": {
+        "height": "250",
+        "man_made": "chimney",
+        "seamark:landmark:category": "chimney",
+        "seamark:type": "landmark"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703469,
+      "lat": 22.3766841,
+      "lon": 113.9196864,
+      "tags": {
+        "height": "215",
+        "man_made": "chimney",
+        "seamark:landmark:category": "chimney",
+        "seamark:type": "landmark"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703504,
+      "lat": 22.4133696,
+      "lon": 113.9102514,
+      "tags": {
+        "seamark:landmark:category": "chimney",
+        "seamark:type": "landmark"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703507,
+      "lat": 22.4145021,
+      "lon": 113.9114364,
+      "tags": {
+        "seamark:landmark:category": "chimney",
+        "seamark:type": "landmark"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703531,
+      "lat": 22.4258833,
+      "lon": 113.9324167,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:information": "Channel marked by lighted beacons",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "6",
+        "seamark:light:period": "3",
+        "seamark:light:range": "2",
+        "seamark:light:reference": "P 3526.66",
+        "seamark:name": "No. 12",
+        "seamark:radar_reflector": "yes",
+        "seamark:type": "beacon_lateral",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703542,
+      "lat": 22.4260167,
+      "lon": 113.9303,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:information": "Channel marked by lighted beacons",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "6",
+        "seamark:light:period": "3",
+        "seamark:light:range": "2",
+        "seamark:light:reference": "P 3526.65",
+        "seamark:name": "No. 10",
+        "seamark:radar_reflector": "yes",
+        "seamark:type": "beacon_lateral",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703549,
+      "lat": 22.4267833,
+      "lon": 113.9352,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:information": "Channel marked by lighted beacons",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "7",
+        "seamark:light:period": "3",
+        "seamark:light:range": "2",
+        "seamark:light:reference": "P 3526.67",
+        "seamark:name": "No. 14",
+        "seamark:radar_reflector": "yes",
+        "seamark:type": "beacon_lateral",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 2192703556,
+      "lat": 22.4282667,
+      "lon": 113.9363833,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:information": "Channel marked by lighted beacons",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "9",
+        "seamark:light:period": "3",
+        "seamark:light:range": "2",
+        "seamark:light:reference": "P 3526.68",
+        "seamark:name": "No. 16",
+        "seamark:radar_reflector": "yes",
+        "seamark:type": "beacon_lateral",
+        "source": "US NGA Pub. 112. 2009-11-12."
+      }
+    },
+    {
+      "type": "node",
+      "id": 2845327440,
+      "lat": 22.1569722,
+      "lon": 113.5016389,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:group": "2",
+        "seamark:light:period": "6",
+        "seamark:name": "M36",
+        "seamark:topmark:colour": "red",
+        "seamark:topmark:shape": "cylinder",
+        "seamark:type": "beacon_lateral",
+        "source": "China MSA Notice No. 1378/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2845327458,
+      "lat": 22.17125,
+      "lon": 113.5220833,
+      "tags": {
+        "seamark:beacon_cardinal:category": "south",
+        "seamark:beacon_cardinal:colour": "yellow;black",
+        "seamark:beacon_cardinal:colour_pattern": "horizontal",
+        "seamark:light:character": "VQ+LFl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "6",
+        "seamark:light:period": "10",
+        "seamark:name": "M30",
+        "seamark:topmark:colour": "black",
+        "seamark:topmark:shape": "2 cones down",
+        "seamark:type": "beacon_cardinal",
+        "source": "China MSA Notice No. 1378/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2845327460,
+      "lat": 22.1753333,
+      "lon": 113.537,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "8",
+        "seamark:light:period": "5",
+        "seamark:light:range": "3",
+        "seamark:light:sequence": "0.5+(4.5)",
+        "seamark:name": "Pedra da Areca",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4396421372,
+      "lat": 22.4757777,
+      "lon": 113.915772,
+      "tags": {
+        "man_made": "lighthouse",
+        "seamark:type": "light_major"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5485898725,
+      "lat": 22.3138833,
+      "lon": 113.9936,
+      "tags": {
+        "seamark:beacon_cardinal:category": "north",
+        "seamark:beacon_cardinal:colour": "black;yellow",
+        "seamark:beacon_cardinal:colour_pattern": "horizontal",
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "2",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3527.9",
+        "seamark:name": "Siu Ho Wan",
+        "seamark:topmark:colour": "black",
+        "seamark:topmark:shape": "2 cones up",
+        "seamark:type": "beacon_cardinal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5792464455,
+      "lat": 22.21925,
+      "lon": 113.5942778,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "yellow",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge Pier No.8",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5792464456,
+      "lat": 22.219,
+      "lon": 113.5944444,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "yellow",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge Pier No.7",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5792464457,
+      "lat": 22.2198889,
+      "lon": 113.5953056,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "yellow",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge Pier No.6",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5792464458,
+      "lat": 22.2196667,
+      "lon": 113.5954722,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "yellow",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge Pier No.5",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5792464459,
+      "lat": 22.22125,
+      "lon": 113.5974444,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "yellow",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge Pier No.4",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5792464460,
+      "lat": 22.2210278,
+      "lon": 113.5976111,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "yellow",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge Pier No.3",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5792464462,
+      "lat": 22.23375,
+      "lon": 113.6148333,
+      "tags": {
+        "seamark:beacon_isolated_danger:colour": "black;red;black",
+        "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "2",
+        "seamark:light:height": "7.5",
+        "seamark:light:period": "5",
+        "seamark:light:range": "4",
+        "seamark:light:reference": "P 3449.57",
+        "seamark:name": "Yanshijiao",
+        "seamark:topmark:colour": "black",
+        "seamark:topmark:shape": "2 spheres",
+        "seamark:type": "beacon_isolated_danger",
+        "source": "China MSA Notice No. 1251/2018"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5793653103,
+      "lat": 22.1667778,
+      "lon": 113.5171944,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:group": "2",
+        "seamark:light:period": "6",
+        "seamark:name": "17",
+        "seamark:topmark:colour": "red",
+        "seamark:topmark:shape": "cylinder",
+        "seamark:type": "beacon_lateral",
+        "source": "China MSA Notice No. 1073/2017"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5793653105,
+      "lat": 22.1578611,
+      "lon": 113.5382778,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:group": "2",
+        "seamark:light:period": "6",
+        "seamark:name": "B15",
+        "seamark:topmark:colour": "red",
+        "seamark:topmark:shape": "cylinder",
+        "seamark:type": "beacon_lateral",
+        "source": "China MSA Notice No. 1378/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5793653107,
+      "lat": 22.1503611,
+      "lon": 113.5447778,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:group": "2",
+        "seamark:light:period": "6",
+        "seamark:name": "B13",
+        "seamark:topmark:colour": "red",
+        "seamark:topmark:shape": "cylinder",
+        "seamark:type": "beacon_lateral",
+        "source": "China MSA Notice No. 1378/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8013903459,
+      "lat": 22.2704444,
+      "lon": 113.6893889,
+      "tags": {
+        "seamark:beacon_isolated_danger:colour": "black;red;black",
+        "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "2",
+        "seamark:light:height": "14",
+        "seamark:light:period": "5",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3449.63",
+        "seamark:name": "Warning test platform",
+        "seamark:topmark:colour": "black",
+        "seamark:topmark:shape": "2 spheres",
+        "seamark:type": "beacon_isolated_danger",
+        "source": "China MSA Notice No. 681/2012"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8073281382,
+      "lat": 22.1545833,
+      "lon": 113.7391111,
+      "tags": {
+        "generator:method": "wind_turbine",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "offshore": "yes",
+        "power": "generator",
+        "seamark:landmark:category": "windmotor",
+        "seamark:type": "landmark",
+        "source": "China MSA Notice No. 794/2026"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8073281390,
+      "lat": 22.1607778,
+      "lon": 113.7354722,
+      "tags": {
+        "ref": "4284.421",
+        "seamark:beacon_special_purpose:colour": "yellow",
+        "seamark:light:character": "Mo",
+        "seamark:light:colour": "yellow",
+        "seamark:light:group": "C",
+        "seamark:light:height": "11",
+        "seamark:light:period": "12",
+        "seamark:light:range": "6",
+        "seamark:light:reference": "P 3521.1357",
+        "seamark:name": "Guishan Marine Wind Farm No.1",
+        "seamark:radio_station:category": "ais",
+        "seamark:radio_station:mmsi": "994121667",
+        "seamark:topmark:colour": "yellow",
+        "seamark:topmark:shape": "x-shape",
+        "seamark:type": "beacon_special_purpose",
+        "source": "China MSA Notice No. 477/2025"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8073281398,
+      "lat": 22.1548056,
+      "lon": 113.7316389,
+      "tags": {
+        "seamark:beacon_lateral:colour": "yellow",
+        "seamark:light:character": "Mo",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "U",
+        "seamark:light:period": "15",
+        "seamark:light:range": "3",
+        "seamark:name": "Guishan Marine Wind Farm No.15",
+        "seamark:topmark:colour": "yellow",
+        "seamark:topmark:shape": "x-shape",
+        "seamark:type": "beacon_special_purpose",
+        "source": "China MSA Notice No. 477/2025"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8093765141,
+      "lat": 22.1688611,
+      "lon": 113.7949222,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "37",
+        "seamark:light:period": "10",
+        "seamark:light:range": "13",
+        "seamark:light:reference": "P 3521.3",
+        "seamark:light:sequence": "1.5+(8.5)",
+        "seamark:name": "Shilong Jiao",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2023."
+      }
+    },
+    {
+      "type": "node",
+      "id": 8205491390,
+      "lat": 22.3564333,
+      "lon": 113.95315,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "6.8",
+        "seamark:light:period": "5",
+        "seamark:light:reference": "P 3527.515",
+        "seamark:type": "light_minor",
+        "source": "https://www.mardep.gov.hk/en/notices/pdf/mdn20175.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8205509303,
+      "lat": 22.30885,
+      "lon": 113.9604833,
+      "tags": {
+        "seamark:light:character": "F",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "4.9",
+        "seamark:light:reference": "P 3527.894",
+        "seamark:type": "light_minor",
+        "source": "https://www.mardep.gov.hk/en/notices/pdf/mdn20176.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8205509304,
+      "lat": 22.30905,
+      "lon": 113.9601667,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "31.5",
+        "seamark:light:reference": "P 3527.892",
+        "seamark:type": "light_minor",
+        "source": "https://www.mardep.gov.hk/en/notices/pdf/mdn20176.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8205509305,
+      "lat": 22.3093167,
+      "lon": 113.9596833,
+      "tags": {
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "30.8",
+        "seamark:light:period": "4",
+        "seamark:light:reference": "P 3527.89",
+        "seamark:type": "light_minor",
+        "source": "https://www.mardep.gov.hk/en/notices/pdf/mdn20176.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8205509306,
+      "lat": 22.3095667,
+      "lon": 113.9592167,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "29.6",
+        "seamark:light:reference": "P 3527.888",
+        "seamark:type": "light_minor",
+        "source": "https://www.mardep.gov.hk/en/notices/pdf/mdn20176.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8205509307,
+      "lat": 22.30975,
+      "lon": 113.9587833,
+      "tags": {
+        "seamark:light:character": "F",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "5",
+        "seamark:light:reference": "P 3527.886",
+        "seamark:type": "light_minor",
+        "source": "https://www.mardep.gov.hk/en/notices/pdf/mdn20176.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8205509308,
+      "lat": 22.3092333,
+      "lon": 113.9609,
+      "tags": {
+        "seamark:light:character": "F",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "4.9",
+        "seamark:light:reference": "P 3527.895",
+        "seamark:type": "light_minor",
+        "source": "https://www.mardep.gov.hk/en/notices/pdf/mdn20176.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8205509309,
+      "lat": 22.3094,
+      "lon": 113.9605667,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "31.6",
+        "seamark:light:reference": "P 3527.893",
+        "seamark:type": "light_minor",
+        "source": "https://www.mardep.gov.hk/en/notices/pdf/mdn20176.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8205509310,
+      "lat": 22.30975,
+      "lon": 113.96015,
+      "tags": {
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "32.1",
+        "seamark:light:period": "4",
+        "seamark:light:reference": "P 3527.891",
+        "seamark:type": "light_minor",
+        "source": "https://www.mardep.gov.hk/en/notices/pdf/mdn20176.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8205509311,
+      "lat": 22.31015,
+      "lon": 113.9598167,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "32.4",
+        "seamark:light:reference": "P 3527.889",
+        "seamark:type": "light_minor",
+        "source": "https://www.mardep.gov.hk/en/notices/pdf/mdn20176.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8205509312,
+      "lat": 22.3105833,
+      "lon": 113.9596667,
+      "tags": {
+        "seamark:light:character": "F",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "4.9",
+        "seamark:light:reference": "P 3527.887",
+        "seamark:type": "light_minor",
+        "source": "https://www.mardep.gov.hk/en/notices/pdf/mdn20176.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8208094552,
+      "lat": 22.1606389,
+      "lon": 113.7355,
+      "tags": {
+        "generator:method": "wind_turbine",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "offshore": "yes",
+        "power": "generator",
+        "ref": "03",
+        "seamark:landmark:category": "windmotor",
+        "seamark:type": "landmark",
+        "source": "China MSA Notice No. 794/2026"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8813176418,
+      "lat": 22.1546944,
+      "lon": 113.8262222,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "12",
+        "seamark:light:period": "3",
+        "seamark:light:range": "4",
+        "seamark:light:reference": "P 3521.25",
+        "seamark:name": "Shisanwan N Breakwater Head",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 679/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9193808686,
+      "lat": 22.1667778,
+      "lon": 113.5338611,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:group": "2",
+        "seamark:light:period": "6",
+        "seamark:name": "B17",
+        "seamark:topmark:colour": "red",
+        "seamark:topmark:shape": "cylinder",
+        "seamark:type": "beacon_lateral",
+        "source": "China MSA Notice No. 1378/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9213271731,
+      "lat": 22.2374739,
+      "lon": 113.5869768,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "3",
+        "seamark:light:height": "10",
+        "seamark:light:period": "10",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3449.4",
+        "seamark:name": "Jiuzhou Gang Breakwater",
+        "seamark:type": "light_minor",
+        "source": "Chart 84248"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9530043879,
+      "lat": 22.4922222,
+      "lon": 113.8032778,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "11",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3456.4",
+        "seamark:name": "Xiaofanshi",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1354/2016"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9530043880,
+      "lat": 22.4905278,
+      "lon": 113.8080833,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "25",
+        "seamark:light:period": "5",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3456.41",
+        "seamark:name": "Dafanshi",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1354/2016"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9819949911,
+      "lat": 22.3105896,
+      "lon": 113.9213492,
+      "tags": {
+        "seamark:landmark:category": "tower",
+        "seamark:type": "landmark"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10819943680,
+      "lat": 22.1548121,
+      "lon": 113.9632984,
+      "tags": {
+        "seamark:fog_signal:category": "horn",
+        "seamark:fog_signal:group": "U",
+        "seamark:fog_signal:period": "30",
+        "seamark:light:character": "Mo",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "U",
+        "seamark:light:height": "19",
+        "seamark:light:period": "15",
+        "seamark:light:range": "10",
+        "seamark:radar_transponder:category": "racon",
+        "seamark:radar_transponder:group": "U",
+        "seamark:type": "platform",
+        "source": "https://www.hydro.gov.hk/ntm/notice/2023-15.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10886802297,
+      "lat": 22.1806667,
+      "lon": 113.5636667,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "9",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3435",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "M9",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10888305504,
+      "lat": 22.18,
+      "lon": 113.5636667,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "9",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3435.2",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "M10",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10888535345,
+      "lat": 22.1808333,
+      "lon": 113.5631667,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "9",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3435.4",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "M11",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10888535346,
+      "lat": 22.1801667,
+      "lon": 113.5631667,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "9",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3435.6",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "M12",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10888551030,
+      "lat": 22.1748333,
+      "lon": 113.5351667,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3442.51",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "M22",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10888551031,
+      "lat": 22.1746667,
+      "lon": 113.5348333,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3442.53",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "M24",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10888551032,
+      "lat": 22.176,
+      "lon": 113.5341667,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3442.52",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "M23",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10888551033,
+      "lat": 22.1761667,
+      "lon": 113.5345,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3442.5",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "M21",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10888916122,
+      "lat": 22.1795,
+      "lon": 113.5448333,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "9",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3441.4",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "M18",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10888916123,
+      "lat": 22.1801667,
+      "lon": 113.5446667,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "9",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3441.3",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "M17",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10888916124,
+      "lat": 22.1796667,
+      "lon": 113.5461667,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "9",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3441.2",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "M16",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10888916125,
+      "lat": 22.1805,
+      "lon": 113.546,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "9",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3441",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "M15",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10888983766,
+      "lat": 22.1796667,
+      "lon": 113.577,
+      "tags": {
+        "seamark:beacon_special_purpose:colour": "yellow",
+        "seamark:light:1:character": "Fl",
+        "seamark:light:1:colour": "yellow",
+        "seamark:light:1:height": "8",
+        "seamark:light:1:period": "3",
+        "seamark:light:1:range": "5",
+        "seamark:light:1:sector_end": "125",
+        "seamark:light:1:sector_start": "305",
+        "seamark:light:1:sequence": "0.5+(2.5)",
+        "seamark:name": "DS2",
+        "seamark:type": "beacon_special_purpose"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10888983767,
+      "lat": 22.1776667,
+      "lon": 113.5803333,
+      "tags": {
+        "seamark:beacon_special_purpose:colour": "yellow",
+        "seamark:light:1:character": "Fl",
+        "seamark:light:1:colour": "yellow",
+        "seamark:light:1:height": "8",
+        "seamark:light:1:period": "3",
+        "seamark:light:1:range": "5",
+        "seamark:light:1:sector_end": "125",
+        "seamark:light:1:sector_start": "305",
+        "seamark:light:1:sequence": "0.5+(2.5)",
+        "seamark:name": "DS1",
+        "seamark:type": "beacon_special_purpose"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10891155165,
+      "lat": 22.1703333,
+      "lon": 113.5796667,
+      "tags": {
+        "seamark:beacon_special_purpose:colour": "yellow",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "yellow",
+        "seamark:light:period": "3",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "DE1",
+        "seamark:type": "beacon_special_purpose"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10891155166,
+      "lat": 22.1776667,
+      "lon": 113.5801667,
+      "tags": {
+        "seamark:beacon_special_purpose:colour": "yellow",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "yellow",
+        "seamark:light:height": "8",
+        "seamark:light:period": "2",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(1.5)",
+        "seamark:name": "DS",
+        "seamark:radar_transponder:category": "racon",
+        "seamark:radar_transponder:group": "M",
+        "seamark:type": "beacon_special_purpose"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10891155167,
+      "lat": 22.1805,
+      "lon": 113.5741667,
+      "tags": {
+        "seamark:beacon_special_purpose:colour": "yellow",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "yellow",
+        "seamark:light:height": "8",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "DS3",
+        "seamark:type": "beacon_special_purpose"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11037216751,
+      "lat": 22.3948889,
+      "lon": 113.6374722,
+      "tags": {
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "7.7",
+        "seamark:light:period": "4",
+        "seamark:light:range": "5",
+        "seamark:name": "Qi'aodao Youtingmatou No.2",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1324/2022"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11037216752,
+      "lat": 22.3938889,
+      "lon": 113.6372222,
+      "tags": {
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "10.8",
+        "seamark:light:period": "4",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3452.5",
+        "seamark:name": "Qi'aodao Youtingmatou No.1",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1324/2022"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11046368400,
+      "lat": 22.176,
+      "lon": 113.5831667,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "8",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.4+(0.6)",
+        "seamark:name": "No.8",
+        "seamark:type": "beacon_lateral"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11046388203,
+      "lat": 22.182,
+      "lon": 113.5778333,
+      "tags": {
+        "seamark:beacon_lateral:category": "starboard",
+        "seamark:beacon_lateral:colour": "green",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "8",
+        "seamark:light:period": "4",
+        "seamark:light:range": "3",
+        "seamark:light:sequence": "0.4+(3.6)",
+        "seamark:name": "No.9",
+        "seamark:type": "beacon_lateral"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11129053120,
+      "lat": 22.2255278,
+      "lon": 113.6017778,
+      "tags": {
+        "man_made": "beacon",
+        "seamark:beacon_isolated_danger:colour": "black;red;black",
+        "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:period": "2",
+        "seamark:light:reference": "P 3449.55",
+        "seamark:name": "No.1",
+        "seamark:topmark:colour": "black",
+        "seamark:topmark:shape": "2 spheres",
+        "seamark:type": "beacon_isolated_danger",
+        "source": "China MSA Notice No. 219/2012"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11143796593,
+      "lat": 22.2516944,
+      "lon": 113.65575,
+      "tags": {
+        "man_made": "beacon",
+        "seamark:beacon_isolated_danger:colour": "black;red;black",
+        "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:period": "2",
+        "seamark:name": "No.2",
+        "seamark:topmark:colour": "black",
+        "seamark:topmark:shape": "2 spheres",
+        "seamark:type": "beacon_isolated_danger",
+        "source": "China MSA Notice No. 219/2012"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11581875134,
+      "lat": 22.3851389,
+      "lon": 113.6034944,
+      "tags": {
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "8.4",
+        "seamark:light:period": "2",
+        "seamark:light:range": "4",
+        "seamark:light:reference": "P 3453.7",
+        "seamark:name": "HZMB No.1 Pier W",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 158/2024"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11581875136,
+      "lat": 22.3849472,
+      "lon": 113.605475,
+      "tags": {
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "8.4",
+        "seamark:light:period": "2",
+        "seamark:light:range": "4",
+        "seamark:light:reference": "P 3453.6",
+        "seamark:name": "HZMB No.1 Pier E",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 158/2024"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11975902587,
+      "lat": 22.1564833,
+      "lon": 113.9628,
+      "tags": {
+        "seamark:fog_signal:category": "horn",
+        "seamark:fog_signal:group": "U",
+        "seamark:fog_signal:period": "30",
+        "seamark:light:character": "Mo",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "U",
+        "seamark:light:height": "19.2",
+        "seamark:light:period": "15",
+        "seamark:light:range": "15",
+        "seamark:light:reference": "P 3523.382",
+        "seamark:type": "light_minor",
+        "source_ref": "https://www.hydro.gov.hk/ntm/notice/2025-45.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11975902588,
+      "lat": 22.15315,
+      "lon": 113.9638167,
+      "tags": {
+        "seamark:fog_signal:category": "horn",
+        "seamark:fog_signal:group": "U",
+        "seamark:fog_signal:period": "30",
+        "seamark:light:character": "Mo",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "U",
+        "seamark:light:height": "19.2",
+        "seamark:light:period": "15",
+        "seamark:light:range": "15",
+        "seamark:light:reference": "P 3523.381",
+        "seamark:type": "light_minor",
+        "source_ref": "https://www.hydro.gov.hk/ntm/notice/2025-45.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12455709713,
+      "lat": 22.1811667,
+      "lon": 113.5715,
+      "tags": {
+        "seamark:beacon_special_purpose:colour": "yellow",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "yellow",
+        "seamark:light:height": "8",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "DS4",
+        "seamark:type": "beacon_special_purpose"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461963972,
+      "lat": 22.1911667,
+      "lon": 113.5596667,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "7",
+        "seamark:light:period": "4",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "1+(3)",
+        "seamark:name": "No.18",
+        "seamark:type": "beacon_lateral"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461963973,
+      "lat": 22.191,
+      "lon": 113.5635,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "8",
+        "seamark:light:period": "2",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.3+(1.7)",
+        "seamark:name": "No.17",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461963974,
+      "lat": 22.189,
+      "lon": 113.5631667,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "8",
+        "seamark:light:period": "2",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.3+(1.7)",
+        "seamark:name": "No.16",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461963975,
+      "lat": 22.1871667,
+      "lon": 113.57,
+      "tags": {
+        "seamark:beacon_lateral:category": "starboard",
+        "seamark:beacon_lateral:colour": "green",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "8",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "No.15",
+        "seamark:type": "beacon_lateral"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461963976,
+      "lat": 22.1828333,
+      "lon": 113.5725,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "8",
+        "seamark:light:period": "2",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(1.5)",
+        "seamark:name": "No.14",
+        "seamark:type": "beacon_lateral"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461963977,
+      "lat": 22.1848333,
+      "lon": 113.573,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "8",
+        "seamark:light:period": "1.5",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(1)",
+        "seamark:name": "No.13",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461963978,
+      "lat": 22.1828333,
+      "lon": 113.5728333,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "8",
+        "seamark:light:period": "2.5",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(2)",
+        "seamark:name": "No.12",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461963979,
+      "lat": 22.1846667,
+      "lon": 113.5736667,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "8",
+        "seamark:light:period": "1.5",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(1)",
+        "seamark:name": "No.11",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461963980,
+      "lat": 22.1825,
+      "lon": 113.5733333,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "8",
+        "seamark:light:period": "2.5",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(2)",
+        "seamark:name": "No.10",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461980867,
+      "lat": 22.1698333,
+      "lon": 113.5733333,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "yellow",
+        "seamark:light:height": "6",
+        "seamark:light:period": "2",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(1.5)",
+        "seamark:name": "MP12",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461980868,
+      "lat": 22.1718333,
+      "lon": 113.5735,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "yellow",
+        "seamark:light:height": "6",
+        "seamark:light:period": "2",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(1.5)",
+        "seamark:name": "MP11",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461980869,
+      "lat": 22.1736667,
+      "lon": 113.5735,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "yellow",
+        "seamark:light:height": "6",
+        "seamark:light:period": "2",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(1.5)",
+        "seamark:name": "MP10",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461980870,
+      "lat": 22.1765,
+      "lon": 113.5728333,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "yellow",
+        "seamark:light:height": "9",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "MP4",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461980871,
+      "lat": 22.1786667,
+      "lon": 113.573,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "yellow",
+        "seamark:light:height": "9",
+        "seamark:light:period": "2.5",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(2)",
+        "seamark:name": "MP3",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461980872,
+      "lat": 22.1763333,
+      "lon": 113.5733333,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "yellow",
+        "seamark:light:height": "9",
+        "seamark:light:period": "2.5",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(2)",
+        "seamark:name": "MP2",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12461980873,
+      "lat": 22.1786667,
+      "lon": 113.5735,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "yellow",
+        "seamark:light:height": "9",
+        "seamark:light:period": "3",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(2.5)",
+        "seamark:name": "MP1",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12528717167,
+      "lat": 22.1668803,
+      "lon": 113.7238395,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "2",
+        "seamark:light:height": "84",
+        "seamark:light:period": "6",
+        "seamark:light:range": "11",
+        "seamark:light:reference": "P 3521.31",
+        "seamark:radar_transponder:category": "racon",
+        "seamark:radar_transponder:group": "M",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12528811913,
+      "lat": 22.3750915,
+      "lon": 113.6254916,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "2",
+        "seamark:light:height": "55",
+        "seamark:light:period": "6",
+        "seamark:light:range": "18",
+        "seamark:light:reference": "P 3452",
+        "seamark:light:sequence": "0.5+(1)+0.5+(4)",
+        "seamark:name": "Tonggu Jiao",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2023."
+      }
+    },
+    {
+      "type": "node",
+      "id": 12528906815,
+      "lat": 22.431,
+      "lon": 113.6595,
+      "tags": {
+        "seamark:light:character": "F",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "46",
+        "seamark:light:range": "9",
+        "seamark:light:reference": "P 3456.11",
+        "seamark:radar_transponder:category": "racon",
+        "seamark:radar_transponder:group": "Z",
+        "seamark:type": "light_minor",
+        "source": "CNHO Notice No. 470/2011"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12528906816,
+      "lat": 22.4348938,
+      "lon": 113.6594969,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "2",
+        "seamark:light:height": "28",
+        "seamark:light:period": "6",
+        "seamark:light:range": "8",
+        "seamark:light:reference": "P 3456",
+        "seamark:name": "Dawang Jiao",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2023."
+      }
+    },
+    {
+      "type": "node",
+      "id": 12529215654,
+      "lat": 22.2569444,
+      "lon": 113.6165,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "2",
+        "seamark:light:height": "5.5",
+        "seamark:light:period": "6",
+        "seamark:light:range": "4",
+        "seamark:light:reference": "P 3449.59",
+        "seamark:name": "Jilong Dao N",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 203/2015"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12529215655,
+      "lat": 22.256,
+      "lon": 113.6168056,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "5.5",
+        "seamark:light:period": "6",
+        "seamark:light:range": "4",
+        "seamark:light:reference": "P 3449.58",
+        "seamark:name": "Jilong Dao S",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 203/2015"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12529231538,
+      "lat": 22.3736111,
+      "lon": 113.628,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "6",
+        "seamark:light:period": "3",
+        "seamark:light:range": "4",
+        "seamark:light:reference": "P 3451.94",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1235/2013"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12529231539,
+      "lat": 22.3746389,
+      "lon": 113.6271389,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:height": "6",
+        "seamark:light:period": "3",
+        "seamark:light:range": "4",
+        "seamark:light:reference": "P 3451.95",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1235/2013"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12587412657,
+      "lat": 22.2216111,
+      "lon": 113.5979444,
+      "tags": {
+        "seamark:light:character": "Mo",
+        "seamark:light:colour": "yellow",
+        "seamark:light:group": "P",
+        "seamark:light:period": "12",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge No.2",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 91/2022"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12587412658,
+      "lat": 22.2213333,
+      "lon": 113.5981389,
+      "tags": {
+        "seamark:light:character": "Mo",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "A",
+        "seamark:light:period": "6",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge No.1",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 91/2022"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12587438179,
+      "lat": 22.2495556,
+      "lon": 113.6524167,
+      "tags": {
+        "seamark:light:character": "Mo",
+        "seamark:light:colour": "yellow",
+        "seamark:light:group": "P",
+        "seamark:light:period": "12",
+        "seamark:light:range": "4",
+        "seamark:name": "Jianghai Bridge No.2",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 91/2022"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12587438180,
+      "lat": 22.2492222,
+      "lon": 113.6525,
+      "tags": {
+        "seamark:light:character": "Mo",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "A",
+        "seamark:light:period": "6",
+        "seamark:light:range": "4",
+        "seamark:name": "Jianghai Bridge No.1",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 91/2022"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12587438181,
+      "lat": 22.2195833,
+      "lon": 113.5947778,
+      "tags": {
+        "seamark:light:character": "Mo",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "A",
+        "seamark:light:period": "6",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge No.6",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 91/2022"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12587438182,
+      "lat": 22.2193056,
+      "lon": 113.5949722,
+      "tags": {
+        "seamark:light:character": "Mo",
+        "seamark:light:colour": "yellow",
+        "seamark:light:group": "P",
+        "seamark:light:period": "12",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge No.5",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 91/2022"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12587438183,
+      "lat": 22.2205833,
+      "lon": 113.5963611,
+      "tags": {
+        "seamark:light:character": "Mo",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "A",
+        "seamark:light:period": "6",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge No.4",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 91/2022"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12587438184,
+      "lat": 22.2203056,
+      "lon": 113.5965556,
+      "tags": {
+        "seamark:light:character": "Mo",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "A",
+        "seamark:light:period": "6",
+        "seamark:light:range": "4",
+        "seamark:name": "Jiuzhou Bridge No.3",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 91/2022"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12942057776,
+      "lat": 22.1781667,
+      "lon": 113.5846667,
+      "tags": {
+        "seamark:beacon_lateral:category": "starboard",
+        "seamark:beacon_lateral:colour": "green",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "green",
+        "seamark:light:height": "8",
+        "seamark:light:period": "2",
+        "seamark:light:range": "5",
+        "seamark:light:sequence": "0.5+(1.5)",
+        "seamark:name": "No.7A",
+        "seamark:type": "beacon_lateral"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13100919518,
+      "lat": 22.4691167,
+      "lon": 113.9837,
+      "tags": {
+        "seamark:landmark:category": "mast",
+        "seamark:type": "landmark"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13277100666,
+      "lat": 22.4352667,
+      "lon": 113.9471,
+      "tags": {
+        "seamark:landmark:function": "temple",
+        "seamark:type": "landmark"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13592631922,
+      "lat": 22.4064333,
+      "lon": 113.9054667,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "3",
+        "seamark:light:height": "131",
+        "seamark:light:period": "10",
+        "seamark:light:range": "15",
+        "seamark:light:reference": "P 3526.2",
+        "seamark:name": "Black Point",
+        "seamark:type": "light_major"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594191256,
+      "lat": 22.2945833,
+      "lon": 113.9115833,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "green",
+        "seamark:light:reference": "P 3525.23",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594191257,
+      "lat": 22.29435,
+      "lon": 113.9111167,
+      "tags": {
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "white",
+        "seamark:light:period": "4",
+        "seamark:light:reference": "P 3525.225",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594191258,
+      "lat": 22.29415,
+      "lon": 113.9107333,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:reference": "P 3525.215",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594191259,
+      "lat": 22.2945667,
+      "lon": 113.91085,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "green",
+        "seamark:light:reference": "P 3525.22",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594191260,
+      "lat": 22.29435,
+      "lon": 113.9104167,
+      "tags": {
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "white",
+        "seamark:light:period": "4",
+        "seamark:light:reference": "P 3525.21",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594191261,
+      "lat": 22.2941333,
+      "lon": 113.9099333,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:reference": "P 3525.2",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594202773,
+      "lat": 22.2748833,
+      "lon": 113.86615,
+      "tags": {
+        "seamark:light:character": "F",
+        "seamark:light:colour": "red",
+        "seamark:light:reference": "P 3525.1",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594202774,
+      "lat": 22.27505,
+      "lon": 113.8659333,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "green",
+        "seamark:light:reference": "P 3525.09",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594202775,
+      "lat": 22.27515,
+      "lon": 113.86545,
+      "tags": {
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "green",
+        "seamark:light:period": "4",
+        "seamark:light:reference": "P 3525.08",
+        "seamark:radar_transponder:category": "racon",
+        "seamark:radar_transponder:group": "R",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594202776,
+      "lat": 22.27525,
+      "lon": 113.8649667,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:reference": "P 3525.07",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594202777,
+      "lat": 22.2751833,
+      "lon": 113.8647,
+      "tags": {
+        "seamark:light:character": "F",
+        "seamark:light:colour": "red",
+        "seamark:light:reference": "P 3525.06",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594202778,
+      "lat": 22.2761167,
+      "lon": 113.8634833,
+      "tags": {
+        "seamark:light:character": "F",
+        "seamark:light:colour": "red",
+        "seamark:light:reference": "P 3525.04",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594202779,
+      "lat": 22.2760667,
+      "lon": 113.8632167,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "green",
+        "seamark:light:reference": "P 3525.03",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594202780,
+      "lat": 22.2762333,
+      "lon": 113.8627667,
+      "tags": {
+        "seamark:light:character": "Iso",
+        "seamark:light:colour": "green",
+        "seamark:light:period": "4",
+        "seamark:light:reference": "P 3525.02",
+        "seamark:radar_transponder:category": "racon",
+        "seamark:radar_transponder:group": "Q",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594202781,
+      "lat": 22.2764,
+      "lon": 113.8623167,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:light:reference": "P 3525.01",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594202782,
+      "lat": 22.2766167,
+      "lon": 113.86215,
+      "tags": {
+        "seamark:light:character": "F",
+        "seamark:light:colour": "red",
+        "seamark:light:reference": "P 3525",
+        "seamark:type": "light_minor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13810733789,
+      "lat": 22.28866,
+      "lon": 113.60377,
+      "tags": {
+        "seamark:beacon_isolated_danger:colour": "black;red;black",
+        "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "2",
+        "seamark:light:height": "6.6",
+        "seamark:light:period": "5",
+        "seamark:light:range": "6",
+        "seamark:light:reference": "P 3449.9",
+        "seamark:topmark:colour": "black",
+        "seamark:topmark:shape": "2 spheres",
+        "seamark:type": "beacon_isolated_danger",
+        "source": "Chart 84219"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13810733790,
+      "lat": 22.4615828,
+      "lon": 113.6472284,
+      "tags": {
+        "seamark:beacon_lateral:category": "port",
+        "seamark:beacon_lateral:colour": "red",
+        "seamark:beacon_lateral:system": "iala-a",
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "red",
+        "seamark:light:group": "2",
+        "seamark:light:period": "6",
+        "seamark:topmark:colour": "red",
+        "seamark:topmark:shape": "cylinder",
+        "seamark:type": "beacon_lateral"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13810733793,
+      "lat": 22.2873265,
+      "lon": 113.6181247,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:group": "2",
+        "seamark:light:height": "18",
+        "seamark:light:period": "5",
+        "seamark:light:range": "5",
+        "seamark:light:reference": "P 3449.7",
+        "seamark:radar_transponder:category": "racon",
+        "seamark:radar_transponder:group": "X",
+        "seamark:type": "light_minor",
+        "source": "Chart 84219"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13813981722,
+      "lat": 22.38875,
+      "lon": 113.6109444,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "yellow",
+        "seamark:name": "Main Pier No.3",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1284/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13813981723,
+      "lat": 22.3885833,
+      "lon": 113.6112222,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "yellow",
+        "seamark:name": "Main Pier No.3",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1284/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13813981724,
+      "lat": 22.3871389,
+      "lon": 113.6098056,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "yellow",
+        "seamark:name": "Main Pier No.2",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1284/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13813981725,
+      "lat": 22.387,
+      "lon": 113.6101389,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "yellow",
+        "seamark:name": "Main Pier No.2",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1284/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13813981726,
+      "lat": 22.3885,
+      "lon": 113.61075,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "green",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1284/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13813981727,
+      "lat": 22.3883056,
+      "lon": 113.6110556,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "green",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1284/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13813981728,
+      "lat": 22.3873333,
+      "lon": 113.6098889,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1284/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13813981729,
+      "lat": 22.3871667,
+      "lon": 113.6102222,
+      "tags": {
+        "seamark:light:character": "Q",
+        "seamark:light:colour": "red",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1284/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13813981730,
+      "lat": 22.3877778,
+      "lon": 113.6102778,
+      "tags": {
+        "seamark:light:character": "F",
+        "seamark:light:colour": "green",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1284/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13813981731,
+      "lat": 22.3875556,
+      "lon": 113.6105278,
+      "tags": {
+        "seamark:light:character": "F",
+        "seamark:light:colour": "green",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1284/2021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13814103379,
+      "lat": 22.3765556,
+      "lon": 113.6109722,
+      "tags": {
+        "seamark:light:character": "Fl",
+        "seamark:light:colour": "white",
+        "seamark:light:height": "8.3",
+        "seamark:light:period": "5",
+        "seamark:light:range": "3",
+        "seamark:light:reference": "P 3453.55",
+        "seamark:name": "Tangjiagang",
+        "seamark:type": "light_minor",
+        "source": "China MSA Notice No. 1205/2024"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13999687050,
+      "lat": 22.1546944,
+      "lon": 113.7316389,
+      "tags": {
+        "generator:method": "wind_turbine",
+        "generator:source": "wind",
+        "generator:type": "horizontal_axis",
+        "offshore": "yes",
+        "power": "generator",
+        "seamark:landmark:category": "windmotor",
+        "seamark:type": "landmark",
+        "source": "China MSA Notice No. 794/2026"
+      }
+    },
+    {
+      "type": "way",
+      "id": 230576208,
+      "bounds": {
+        "minlat": 22.1963929,
+        "minlon": 113.5496618,
+        "maxlat": 22.1964751,
+        "maxlon": 113.5497503
+      },
+      "nodes": [
+        4069436665,
+        4069436666,
+        4069436667,
+        4069436668,
+        4069436669,
+        4069436670,
+        4069436671,
+        2390671472,
+        2390671474,
+        4069436657,
+        4069436658,
+        4069436659,
+        4069436660,
+        4069436661,
+        4069436662,
+        4069436663,
+        4069436664,
+        2390671470,
+        2390671469,
+        4069436665
+      ],
+      "geometry": [
+        {
+          "lat": 22.1964042,
+          "lon": 113.5497372
+        },
+        {
+          "lat": 22.1963967,
+          "lon": 113.5497255
+        },
+        {
+          "lat": 22.1963929,
+          "lon": 113.5497117
+        },
+        {
+          "lat": 22.1963934,
+          "lon": 113.5496974
+        },
+        {
+          "lat": 22.1963981,
+          "lon": 113.549684
+        },
+        {
+          "lat": 22.1964065,
+          "lon": 113.5496729
+        },
+        {
+          "lat": 22.1964177,
+          "lon": 113.5496653
+        },
+        {
+          "lat": 22.1964305,
+          "lon": 113.5496618
+        },
+        {
+          "lat": 22.1964444,
+          "lon": 113.5496631
+        },
+        {
+          "lat": 22.196457,
+          "lon": 113.5496693
+        },
+        {
+          "lat": 22.196467,
+          "lon": 113.5496797
+        },
+        {
+          "lat": 22.1964733,
+          "lon": 113.5496931
+        },
+        {
+          "lat": 22.1964751,
+          "lon": 113.5497079
+        },
+        {
+          "lat": 22.1964723,
+          "lon": 113.5497226
+        },
+        {
+          "lat": 22.1964651,
+          "lon": 113.5497354
+        },
+        {
+          "lat": 22.1964544,
+          "lon": 113.5497449
+        },
+        {
+          "lat": 22.1964413,
+          "lon": 113.5497501
+        },
+        {
+          "lat": 22.1964274,
+          "lon": 113.5497503
+        },
+        {
+          "lat": 22.1964149,
+          "lon": 113.5497458
+        },
+        {
+          "lat": 22.1964042,
+          "lon": 113.5497372
+        }
+      ],
+      "tags": {
+        "building": "yes",
+        "height": "104.2",
+        "man_made": "lighthouse",
+        "name:en": "Guia Lighthouse",
+        "name:pt": "Farol da Guia",
+        "seamark:type": "light_major",
+        "wikidata": "Q3313058",
+        "wikimedia_commons": "Category:Guia Lighthouse (Macau)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 733499605,
+      "bounds": {
+        "minlat": 22.4804773,
+        "minlon": 113.9280695,
+        "maxlat": 22.4805411,
+        "maxlon": 113.9281386
+      },
+      "nodes": [
+        6869289609,
+        6869289610,
+        6869289611,
+        6869289612,
+        6869289613,
+        6869289595,
+        6869289596,
+        6869289597,
+        6869289598,
+        6869289603,
+        6869289604,
+        6869289605,
+        6869289606,
+        6869289607,
+        6869289608,
+        6869289599,
+        6869289600,
+        6869289601,
+        6869289602,
+        6869289609
+      ],
+      "geometry": [
+        {
+          "lat": 22.4804805,
+          "lon": 113.9281201
+        },
+        {
+          "lat": 22.4804773,
+          "lon": 113.9281094
+        },
+        {
+          "lat": 22.4804773,
+          "lon": 113.9280982
+        },
+        {
+          "lat": 22.4804807,
+          "lon": 113.9280877
+        },
+        {
+          "lat": 22.480487,
+          "lon": 113.9280788
+        },
+        {
+          "lat": 22.4804956,
+          "lon": 113.9280725
+        },
+        {
+          "lat": 22.480506,
+          "lon": 113.9280695
+        },
+        {
+          "lat": 22.4805168,
+          "lon": 113.9280704
+        },
+        {
+          "lat": 22.4805266,
+          "lon": 113.9280751
+        },
+        {
+          "lat": 22.4805345,
+          "lon": 113.9280831
+        },
+        {
+          "lat": 22.4805395,
+          "lon": 113.9280934
+        },
+        {
+          "lat": 22.4805411,
+          "lon": 113.9281049
+        },
+        {
+          "lat": 22.480539,
+          "lon": 113.9281164
+        },
+        {
+          "lat": 22.4805336,
+          "lon": 113.9281264
+        },
+        {
+          "lat": 22.4805254,
+          "lon": 113.928134
+        },
+        {
+          "lat": 22.4805154,
+          "lon": 113.9281382
+        },
+        {
+          "lat": 22.480505,
+          "lon": 113.9281386
+        },
+        {
+          "lat": 22.4804951,
+          "lon": 113.9281355
+        },
+        {
+          "lat": 22.4804866,
+          "lon": 113.9281291
+        },
+        {
+          "lat": 22.4804805,
+          "lon": 113.9281201
+        }
+      ],
+      "tags": {
+        "building": "yes",
+        "man_made": "lighthouse",
+        "seamark:type": "light_major"
+      }
+    },
+    {
+      "type": "way",
+      "id": 822828466,
+      "bounds": {
+        "minlat": 22.1958731,
+        "minlon": 113.8460066,
+        "maxlat": 22.1959271,
+        "maxlon": 113.8460654
+      },
+      "nodes": [
+        7682547776,
+        7682547777,
+        7682547778,
+        1293079555,
+        7682547776
+      ],
+      "geometry": [
+        {
+          "lat": 22.1959109,
+          "lon": 113.8460654
+        },
+        {
+          "lat": 22.1958731,
+          "lon": 113.8460481
+        },
+        {
+          "lat": 22.1958894,
+          "lon": 113.8460066
+        },
+        {
+          "lat": 22.1959271,
+          "lon": 113.8460238
+        },
+        {
+          "lat": 22.1959109,
+          "lon": 113.8460654
+        }
+      ],
+      "tags": {
+        "addr:suburb:en": "Fan Lau",
+        "man_made": "lighthouse",
+        "name:en": "Fan Lau Light House",
+        "seamark:light:1:character": "Fl",
+        "seamark:light:1:colour": "white",
+        "seamark:light:1:height": "20",
+        "seamark:light:1:period": "5",
+        "seamark:light:1:range": "14",
+        "seamark:light:1:sector_end": "154",
+        "seamark:light:1:sector_start": "261",
+        "seamark:light:1:sequence": "0.5+(4.5)",
+        "seamark:light:reference": "P 3524",
+        "seamark:type": "light_minor",
+        "source": "US NGA Pub. 112. 2025-08-27.",
+        "wikidata": "Q105162724"
+      }
+    }
+  ]
+}

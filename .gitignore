@@ -1,0 +1,10 @@
+/results/
+__pycache__/
+*.py[cod]
+*.log
+*.lic
+.env
+.venv/
+*.zip
+*.pdf
+*.png
